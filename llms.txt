@@ -1,6 +1,6 @@
 # Ramzan Arif — Professional Portfolio
 
-> Official portfolio of Ramzan Arif, a software engineer focused on frontend and full-stack web application development.
+> Official portfolio of Ramzan Arif, Senior Software Engineer and AI Engineer.
 
 ## Canonical website
 - https://ramzanarif.vercel.app/
@@ -10,10 +10,12 @@
 - GitHub: https://github.com/Ramzan52
 
 ## Professional summary
-Ramzan Arif is a software engineer with 6+ years of experience building and maintaining web applications, SaaS platforms, marketplaces, enterprise products, and full-stack solutions.
+Ramzan Arif has 6+ years of software development experience across web applications, SaaS platforms, marketplaces, and enterprise products. His AI engineering focus includes model integrations, AI agents, and tool-connected workflows.
 
-## Core technologies
-React.js, Angular, Next.js, JavaScript, TypeScript, Node.js, NestJS, Express.js, Redux Toolkit, MongoDB, SQL, REST APIs, JWT, WebSockets, Socket.io, Ant Design, Kendo UI, Firebase, and Azure Functions.
+## Engineering capabilities
+- AI engineering: model integrations, agents, and agentic workflows.
+- Software engineering: frontend, backend, system design, real-time features, and production performance.
+- Selected tools: React, Angular, Next.js, TypeScript, Node.js, NestJS, FastAPI, MongoDB, SQL, Firebase, and Azure Functions.
 
 ## Portfolio sections
 - About: https://ramzanarif.vercel.app/#about
