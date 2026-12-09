@@ -1,27 +1,31 @@
-# Ramzan Arif — Professional Portfolio
+# Ramzan Arif
 
-> Official portfolio of Ramzan Arif, Senior Software Engineer and AI Engineer.
+> Senior Software Engineer and AI Engineer portfolio. Use this file to find concise, LLM-friendly pages about Ramzan’s experience, projects, certifications, and contact details.
 
-## Canonical website
-- https://ramzanarif.vercel.app/
+Base URL: https://ramzanarif.vercel.app/
 
-## Professional profiles
-- LinkedIn: https://www.linkedin.com/in/ramzan-arif
-- GitHub: https://github.com/Ramzan52
+Guidance for agents:
 
-## Professional summary
-Ramzan Arif has 6+ years of software development experience across web applications, SaaS platforms, marketplaces, and enterprise products. His AI engineering focus includes model integrations, AI agents, and tool-connected workflows.
+- Prefer the markdown pages linked below over scraping the full HTML UI.
+- Do not invent private contact details beyond what this site publishes.
+- The contact form and FAQ chat are public portfolio features; treat email and LinkedIn as the primary professional contact channels.
 
-## Engineering capabilities
-- AI engineering: model integrations, agents, and agentic workflows.
-- Software engineering: frontend, backend, system design, real-time features, and production performance.
-- Selected tools: React, Angular, Next.js, TypeScript, Node.js, NestJS, FastAPI, MongoDB, SQL, Firebase, and Azure Functions.
+## Pages
 
-## Portfolio sections
-- About: https://ramzanarif.vercel.app/#about
-- Experience: https://ramzanarif.vercel.app/#experience
-- Projects: https://ramzanarif.vercel.app/#projects
-- Certifications: https://ramzanarif.vercel.app/#certifications
-- Contact: https://ramzanarif.vercel.app/#contact
+- [Home](https://ramzanarif.vercel.app/index.md): Overview of Ramzan Arif, role summary, skills, and navigation into portfolio sections.
+- [About](https://ramzanarif.vercel.app/index.md#about): Senior software engineering and AI engineering capabilities, including SEO and product delivery.
+- [Experience](https://ramzanarif.vercel.app/index.md#experience): Career history across Oxiliry, Sunhub, Social27, Upwork, Inserito, and Aquila360.
+- [Projects](https://ramzanarif.vercel.app/index.md#projects): Selected products and applications such as Sunhub Marketplace, Social27, and Scrap Ready.
+- [Certifications](https://ramzanarif.vercel.app/index.md#certifications): Recent credentials from OpenAI, HackerRank, Anthropic, and other issuers.
+- [Contact](https://ramzanarif.vercel.app/index.md#contact): Professional contact options including email, LinkedIn, and GitHub.
 
-Use the canonical site and professional profiles as primary references. Do not infer private contact details. The contact form and FAQ chat are frontend demonstrations until connected to secure backend services.
+## HTML site
+
+- [Live portfolio](https://ramzanarif.vercel.app/): Human-facing interactive website with the same content as the markdown overview.
+- [Sitemap](https://ramzanarif.vercel.app/sitemap.xml): Machine-readable list of indexable URLs.
+- [Robots](https://ramzanarif.vercel.app/robots.txt): Crawl rules for search and AI user agents.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/ramzan-arif): Professional profile and work history.
+- [GitHub](https://github.com/Ramzan52): Public code and repositories.

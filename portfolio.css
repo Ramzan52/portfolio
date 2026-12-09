@@ -604,11 +604,11 @@ body::before {
   transition: opacity .4s, transform .5s cubic-bezier(.2,.8,.2,1);
 }
 .hero.in-view .hero-copy {
-  animation: hero-settle .9s cubic-bezier(.16,1,.3,1) both;
+  animation: hero-settle .7s cubic-bezier(.16,1,.3,1) both;
 }
 @keyframes hero-settle {
-  from { opacity: 0; transform: translateY(28px) rotateX(8deg); }
-  to { opacity: 1; transform: none; }
+  from { transform: translateY(16px); }
+  to { transform: none; }
 }
 .neural-frame {
   transition: transform .18s ease-out, box-shadow .35s;
@@ -914,4 +914,10 @@ header, header.scrolled {
     min-height: 140px;
   }
   .art-shell-hero { width: clamp(84px, 28vw, 130px); }
+}
+
+.neural-frame picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
